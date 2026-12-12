@@ -90,14 +90,14 @@ Example input that returns only spot listings on Binance and Upbit from the last
 
 Tokenearly watches the official announcement channels of 10+ exchanges. Binance and Gate.io arrive over the exchanges' own WebSocket streams, with no polling interval to wait out; the other exchanges are polled at high frequency. Every announcement is classified as a spot or futures listing, the token symbols are extracted from the title, and the title is translated into English, Chinese and Korean. This Actor reads Tokenearly's public listing feed and maps it into the flat dataset format above.
 
-If you need push notifications instead of a dataset, the same feed powers the Tokenearly Telegram channel and the alerting product, which can also filter announcements by keyword and deliver them to Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and generic webhooks.
+If you need push notifications instead of a dataset, the same feed powers the Tokenearly Telegram channel and the alerting product, which can also filter announcements by keyword and deliver them to Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu, or to your own code through the [Developer API](https://tokenearly.com/en/developers) (REST and a WebSocket stream).
 
 ## Other ways to use the same data
 
 - Website: [tokenearly.com](https://tokenearly.com) and the live [listings page](https://tokenearly.com/listings)
 - Python: [`pip install tokenearly`](https://pypi.org/project/tokenearly/)
 - Node.js: [`npm install tokenearly`](https://www.npmjs.com/package/tokenearly)
-- n8n: [Send new token listing alerts from 10 crypto exchanges to Telegram, Discord and Google Sheets](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-google-sheets/)
+- n8n: [Send new token listing alerts from 10+ crypto exchanges to Telegram, Discord and Sheets](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-sheets/)
 - Telegram channel: [t.me/tokenearly_channel](https://t.me/tokenearly_channel)
 - Source code: [github.com/tokenearly](https://github.com/tokenearly)
 
